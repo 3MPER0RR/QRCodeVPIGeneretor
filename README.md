@@ -1,8 +1,6 @@
-# QR-VPI · Visual Prompt Injection Carrier Generator
+# QRcodeVPI Generator
 
-A standard QR code (ISO/IEC 18004) generator used as a **benign, decodable carrier** to
-study *Visual / Indirect Prompt Injection (VPI)* on Vision-Language Models (VLMs) and
-vision-enabled agents.
+A standard QR code (ISO/IEC 18004) generator
 
 > ⚠️ **Scope: educational & authorized red-team research only.**
 > The generated artifact is a *real, standards-compliant, decodable* QR code carrying a
